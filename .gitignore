@@ -1,0 +1,6 @@
+.claude/
+node_modules/
+*.exe
+*.log
+kiro2cc/kiro2cc
+proxy_server.log
